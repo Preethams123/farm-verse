@@ -1,0 +1,53 @@
+/* ── MOBILE OPTIMIZATIONS (COMPONENT OVERRIDES) ───────────────── */
+
+@media (max-width: 768px) {
+  .mandi-summary {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .mandi-stat-card {
+    padding: 16px;
+  }
+  
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+
+  .detail-layout {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+  
+  /* Compact Metrics for Mobile */
+  .metrics-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .info-grid-split {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Footer adjustments */
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .f-links {
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .mandi-summary {
+    grid-template-columns: 1fr;
+  }
+  
+  .metrics-row {
+    grid-template-columns: 1fr;
+  }
+}
